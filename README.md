@@ -1,25 +1,4 @@
-<!---
-laffrent/laffrent is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
 
-<div id="badges" align="center">
-  <a href="https://www.kaggle.com/laffrent">
-    <img src="https://img.shields.io/badge/Kaggle-blue?style=for-the-badge&logo=Kaggle&logoColor=white" alt="Kaggle Badge"/>
-  </a>
-    <a href="mailto:eatolstoy@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-white?style=for-the-badge&logo=gmail&logoColor=rgb" alt="Gmail Badge"/>
-  </a>
-  <a href="https://t.me/tol100y">
-    <img src="https://img.shields.io/badge/telegram-black?style=for-the-badge&logo=telegram&logoColor=rgb" alt="Telegram Badge"/>
-  </a>
-</div>
-
-
-### 💻 About Me :
-**My name is Evgeniy Tolstoy. Welcome**
-
----
 
 ### 🕸️ My Stack :
 
